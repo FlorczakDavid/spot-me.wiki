@@ -27,3 +27,16 @@ Le projet spot me permet de géolocaliser des evenements, des bons plans, des bo
 * Gestion de projet
 * A partir du moment ou des fonctionnalité sont détaillées: maquettage, charte graphique (couleurs, iconographie, police de character) 
   * montrer qu'on s'interesse a l'existant
+
+## Conception et modélisation de la base de données
+
+### Dictionnaire de données
+
+#### Entité: Spot
+| Attribut | Type | Longueur/Précision | Obligatoire | Exemple |
+| --- | --- | --- | --- | --- |
+| **Nom** | Text | 200 | ✅ | Bowling des Dunes |
+| Description | Text | 2000 | ❌ | Super bowling en famille |
+| Image | Text | 60 | ❌ | Lorem-ipsum-dolor-sit-amet.png |
+| **Latitude**  | Décimal | 9,6 | ✅ | 48.8575 |
+| **Longitude**  | Décimal | 9,6 | ✅ | 2.3514 |
