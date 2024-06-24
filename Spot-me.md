@@ -44,6 +44,17 @@ Le projet spot me permet de géolocaliser des evenements, des bons plans, des bo
 ### Modele Conceptuel des Donnees (MCD)
 ![E-A](https://github.com/FlorczakDavid/spot-me/assets/56253222/26c22c53-1869-4de5-aaa9-310356df946e)
 
-### Modele Logique des DOnnees Relationnelle (MLD-R)
+### Modele Logique des Donnees Relationnelle (MLD-R)
 ![MLD](https://github.com/FlorczakDavid/spot-me/assets/56253222/2a95842c-092d-470b-bac0-68389679d9bf)
 
+### Modele Physique des Donnees (MBD)
+```
+CREATE TABLE t_spots(
+   spot_name VARCHAR(50),
+   spot_lat VARCHAR(50),
+   spot_lng VARCHAR(50),
+   spot_desc VARCHAR(50),
+   spot_img VARCHAR(50),
+   PRIMARY KEY(spot_name, spot_lat, spot_lng)
+);
+```
