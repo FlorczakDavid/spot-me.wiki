@@ -58,3 +58,32 @@ CREATE TABLE t_spots(
    CONSTRAINT t_spots_pkey PRIMARY KEY(spot_name, spot_lat, spot_lng)
 );
 ```
+
+## Implémentation de la base de donnée
+
+### Script DDL de mise en place de la base de donnée
+
+```sql
+DROP TABLE IF EXISTS t_spots;
+
+CREATE TABLE t_spots(
+	id_spot INT GENERATED ALWAYS AS IDENTITY,
+   	spot_name VARCHAR(200),
+   	spot_lat DECIMAL(9,6),
+   	spot_lng DECIMAL(9,6),
+   	spot_desc VARCHAR(2000),
+   	spot_img VARCHAR(60),
+   	CONSTRAINT t_spots_pkey PRIMARY KEY (id_spot),
+   	CONSTRAINT t_spots_ukey UNIQUE (spot_name, spot_lat, spot_lng)
+);
+```
+
+### Script DML d'initialisation des données
+
+```sql
+DELETE FROM t_spots;
+
+INSERT INTO t_spots (spot_name, spot_lat, spot_lng, spot_desc) VALUES
+	('celtic clover', 48.86328976481655, 2.3482775111142575, 'un bar a guiness a chatelet'),
+	('The 1/3rd coffee bar', 35.70252709088118, 139.77220392300111, 'un bar a tokyo');
+```
