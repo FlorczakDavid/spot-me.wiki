@@ -40,3 +40,8 @@ Le projet spot me permet de géolocaliser des evenements, des bons plans, des bo
 | Image | Text | 60 | ❌ | Lorem-ipsum-dolor-sit-amet.png |
 | **Latitude**  | Décimal | 9,6 | ✅ | 48.8575 |
 | **Longitude**  | Décimal | 9,6 | ✅ | 2.3514 |
+
+![E-A](https://github.com/FlorczakDavid/spot-me/assets/56253222/26c22c53-1869-4de5-aaa9-310356df946e)
+
+![MLD](https://github.com/FlorczakDavid/spot-me/assets/56253222/2a95842c-092d-470b-bac0-68389679d9bf)
+
