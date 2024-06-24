@@ -1,3 +1,5 @@
+Le Chef d'oeuvre n'est pas un concours de start-up, pas une innovation, pas non plus un produit finis, pas meme un MVP (Minimum Viable Product). C'est un prototype.
+
 # Projet Spot me
 
 Le projet spot me permet de géolocaliser des evenements, des bons plans, des bonnes table pour partager avec une communauté. L'application s'adresse au grand public et qui utilisera majoritairement son telephone portable, cependant l'application sera utilisable avec son ordinateur de bureau.
@@ -9,7 +11,8 @@ Le projet spot me permet de géolocaliser des evenements, des bons plans, des bo
 * Ajouter des spots (S)
 * Modifier des spots (S)
 * Supprimer des spots (S)
-* Acceder aux spots des utilisateurs (S, A, V)
+* Consulter ses propres spots (S)
+* Acceder aux spots des autres utilisateurs (S, A, V)
 * Ajouter des spots en favoris (S)
 * retrouver ses spots favoris (S)
 
@@ -17,3 +20,10 @@ Le projet spot me permet de géolocaliser des evenements, des bons plans, des bo
 * Visiteur (prospect) : un futur utilisateur qui n'as pas encore créer de compte
 * Anon : un utilisateur enregistré mais pas encore authentifié
 * Spotteur (Membre) : un utilisateur authentifié qui partage ses spots
+
+## Divers
+* Persona: utilisateur idéal avec son identité, culture, objectifs et frustrations
+* benchmark, SWOT, MoSCoW
+* Gestion de projet
+* A partir du moment ou des fonctionnalité sont détaillées: maquettage, charte graphique (couleurs, iconographie, police de character) 
+  * montrer qu'on s'interesse a l'existant
