@@ -48,7 +48,7 @@ Le projet spot me permet de géolocaliser des evenements, des bons plans, des bo
 ![MLD](https://github.com/FlorczakDavid/spot-me/assets/56253222/2a95842c-092d-470b-bac0-68389679d9bf)
 
 ### Modele Physique des Donnees (MBD)
-```
+```sql
 CREATE TABLE t_spots(
    spot_name VARCHAR(200),
    spot_lat DECIMAL(9,6),
