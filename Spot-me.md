@@ -37,7 +37,7 @@ Le projet spot me permet de géolocaliser des evenements, des bons plans, des bo
 | --- | --- | --- | --- | --- |
 | **Nom** | Text | 200 | ✅ | Bowling des Dunes |
 | Description | Text | 2000 | ❌ | Super bowling en famille |
-| Image | Text | 60 | ❌ | Lorem-ipsum-dolor-sit-amet.png |
+| Image | Text | 41 | ❌ | Lorem-ipsum-dolor-sit-amet.png |
 | **Latitude**  | Décimal | 9,6 | ✅ | 48.8575 |
 | **Longitude**  | Décimal | 9,6 | ✅ | 2.3514 |
 
