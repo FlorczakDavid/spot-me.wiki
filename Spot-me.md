@@ -35,11 +35,16 @@ Le projet spot me permet de géolocaliser des evenements, des bons plans, des bo
 #### Entité: Spot
 | Attribut | Type | Longueur/Précision | Obligatoire | Exemple |
 | --- | --- | --- | --- | --- |
-| **Nom** | Text | 200 | ✅ | Bowling des Dunes |
-| Description | Text | 2000 | ❌ | Super bowling en famille |
-| Image | Text | 41 | ❌ | Lorem-ipsum-dolor-sit-amet.png |
+| **Nom** | Texte | 200 | ✅ | Bowling des Dunes |
+| Description | Texte | 2000 | ❌ | Super bowling en famille |
+| Image | Texte | 41 | ❌ | Lorem-ipsum-dolor-sit-amet.png |
 | **Latitude**  | Décimal | 9,6 | ✅ | 48.8575 |
 | **Longitude**  | Décimal | 9,6 | ✅ | 2.3514 |
+
+#### Entité: Catégorie
+| Attribut | Type | Longueur/Précision | Obligatoire | Exemple |
+| --- | --- | --- | --- | --- |
+| **Nom** | Texte | 100 | ✅ | Réstaurant, Cinéma, Bar |
 
 ### Modele Conceptuel des Donnees (MCD)
 ![E-A](https://github.com/FlorczakDavid/spot-me/assets/56253222/26c22c53-1869-4de5-aaa9-310356df946e)
