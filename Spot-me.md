@@ -67,7 +67,7 @@ CREATE TABLE t_spots(
    spot_img VARCHAR(60),
    category_name VARCHAR(100),
    CONSTRAINT t_spots_pkey PRIMARY KEY(spot_name, spot_lat, spot_lng),
-   FOREIGN KEY(category_name) REFERENCES t_categories(category_name)
+   CONSTRAINT t_spots_categories_fkey FOREIGN KEY(category_name) REFERENCES t_categories(category_name)
 
 );
 ```
