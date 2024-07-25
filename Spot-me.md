@@ -47,10 +47,10 @@ Le projet spot me permet de géolocaliser des evenements, des bons plans, des bo
 | **Nom** | Texte | 100 | ✅ | Réstaurant, Cinéma, Bar |
 
 ### Modele Conceptuel des Donnees (MCD)
-![E-A](https://github.com/FlorczakDavid/spot-me/assets/56253222/26c22c53-1869-4de5-aaa9-310356df946e)
+<img width="514" alt="Screenshot 2024-07-25 at 14 21 45" src="https://github.com/user-attachments/assets/5669f790-3e7b-447b-8545-16b32d9578c6">
 
 ### Modele Logique des Donnees Relationnelle (MLD-R)
-![MLD](https://github.com/FlorczakDavid/spot-me/assets/56253222/2a95842c-092d-470b-bac0-68389679d9bf)
+<img width="520" alt="Screenshot 2024-07-25 at 14 22 04" src="https://github.com/user-attachments/assets/8566d985-d0aa-4093-bb46-ebf880dcc7e8">
 
 ### Modele Physique des Donnees (MBD)
 ```sql
