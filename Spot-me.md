@@ -52,15 +52,23 @@ Le projet spot me permet de géolocaliser des evenements, des bons plans, des bo
 ### Modele Logique des Donnees Relationnelle (MLD-R)
 <img width="520" alt="Screenshot 2024-07-25 at 14 22 04" src="https://github.com/user-attachments/assets/8566d985-d0aa-4093-bb46-ebf880dcc7e8">
 
-### Modele Physique des Donnees (MBD)
+### Modele Physique des Donnees (MPD)
 ```sql
+CREATE TABLE t_categories(
+   category_name VARCHAR(100),
+   PRIMARY KEY(category_name)
+);
+
 CREATE TABLE t_spots(
    spot_name VARCHAR(200),
    spot_lat DECIMAL(9,6),
    spot_lng DECIMAL(9,6),
    spot_desc VARCHAR(2000),
    spot_img VARCHAR(60),
-   CONSTRAINT t_spots_pkey PRIMARY KEY(spot_name, spot_lat, spot_lng)
+   category_name VARCHAR(100),
+   CONSTRAINT t_spots_pkey PRIMARY KEY(spot_name, spot_lat, spot_lng),
+   FOREIGN KEY(category_name) REFERENCES t_categories(category_name)
+
 );
 ```
 
@@ -70,6 +78,14 @@ CREATE TABLE t_spots(
 
 ```sql
 DROP TABLE IF EXISTS t_spots;
+DROP TABLE IF EXISTS t_categories;
+
+CREATE TABLE t_categories(
+   	id_category INT GENERATED ALWAYS AS IDENTITY,
+   	category_name VARCHAR(100) NOT NULL,
+   	CONSTRAINT t_categories_pkey PRIMARY KEY(id_category),
+   	CONSTRAINT t_categories_ukey UNIQUE (category_name)
+);
 
 CREATE TABLE t_spots(
 	id_spot INT GENERATED ALWAYS AS IDENTITY,
@@ -77,10 +93,15 @@ CREATE TABLE t_spots(
    	spot_lat DECIMAL(9,6),
    	spot_lng DECIMAL(9,6),
    	spot_desc VARCHAR(2000),
-   	spot_img VARCHAR(41),
+   	spot_img VARCHAR(60),
+   	spot_category_id INT,
    	CONSTRAINT t_spots_pkey PRIMARY KEY (id_spot),
-   	CONSTRAINT t_spots_ukey UNIQUE (spot_name, spot_lat, spot_lng)
+    CONSTRAINT t_spots_ukey UNIQUE (spot_name, spot_lat, spot_lng),
+    CONSTRAINT t_spots_categories_fkey FOREIGN KEY(spot_category_id) 
+    	REFERENCES t_categories(id_category)
 );
+
+SELECT * FROM t_spots ts , t_categories; 
 ```
 
 ### Script DML d'initialisation des données
